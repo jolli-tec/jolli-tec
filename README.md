@@ -1,6 +1,6 @@
 ### Hello there!
 
-https://github.com/jolli-tec/jolli-tec/blob/main/banner%20%20github.png
+![Alt text](https://github.com/jolli-tec/jolli-tec/blob/main/Not%20chasing%2C%20not%20waiting.png)
 
 <!--
 **jolli-tec/jolli-tec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
